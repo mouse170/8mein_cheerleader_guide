@@ -191,7 +191,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
       "instagram": "https://www.instagram.com/shu_gang._/",
       "instagramHandle": "shu_gang._",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 91665,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "02",
@@ -238,7 +240,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
       "instagram": "https://www.instagram.com/s_09k/",
       "instagramHandle": "s_09k",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 24553,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "03",
@@ -280,7 +284,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
       "instagram": "https://www.instagram.com/o3o3o_5/",
       "instagramHandle": "o3o3o_5",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 36121,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "04",
@@ -323,7 +329,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
       "instagram": "https://www.instagram.com/dear_rin___/",
       "instagramHandle": "dear_rin___",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 27494,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "05",
@@ -366,7 +374,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
       "instagram": "https://www.instagram.com/_chxewony/",
       "instagramHandle": "_chxewony",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 28308,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "06",
@@ -411,7 +421,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08",
       "instagram": "https://www.instagram.com/baeja_07/",
       "instagramHandle": "baeja_07",
-      "instagramSource": "中韓維基百科確認"
+      "instagramSource": "中韓維基百科確認",
+      "instagramFollowers": 118645,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "07",
@@ -451,7 +463,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08",
       "instagram": "https://www.instagram.com/doa_1224/",
       "instagramHandle": "doa_1224",
-      "instagramSource": "中韓維基百科確認"
+      "instagramSource": "中韓維基百科確認",
+      "instagramFollowers": 370478,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "08",
@@ -492,7 +506,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08",
       "instagram": "https://www.instagram.com/wlgus2qh/",
       "instagramHandle": "wlgus2qh",
-      "instagramSource": "中韓維基百科確認"
+      "instagramSource": "中韓維基百科確認",
+      "instagramFollowers": 770343,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "09",
@@ -530,7 +546,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08",
       "instagram": "https://www.instagram.com/h0_barbie/",
       "instagramHandle": "h0_barbie",
-      "instagramSource": "中文維基百科確認"
+      "instagramSource": "中文維基百科確認",
+      "instagramFollowers": 634243,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "10",
@@ -585,7 +603,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08",
       "instagram": "https://www.instagram.com/yd._.mozzi/",
       "instagramHandle": "yd._.mozzi",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 74020,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "11",
@@ -621,7 +641,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
       "instagram": "https://www.instagram.com/_kahyun__/",
       "instagramHandle": "_kahyun__",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 15477,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "12",
@@ -657,7 +679,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
       "instagram": "https://www.instagram.com/yoon.ga0/",
       "instagramHandle": "yoon.ga0",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 5400,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "13",
@@ -693,7 +717,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
       "instagram": "https://www.instagram.com/zzzzzoohee/",
       "instagramHandle": "zzzzzoohee",
-      "instagramSource": "中韓維基百科確認"
+      "instagramSource": "中韓維基百科確認",
+      "instagramFollowers": 136377,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "14",
@@ -731,7 +757,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
       "instagram": "https://www.instagram.com/naaa_.y/",
       "instagramHandle": "naaa_.y",
-      "instagramSource": "中韓維基百科確認"
+      "instagramSource": "中韓維基百科確認",
+      "instagramFollowers": 346210,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "15",
@@ -771,7 +799,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
       "instagram": "https://www.instagram.com/godxxu_v0v/",
       "instagramHandle": "godxxu_v0v",
-      "instagramSource": "韓文維基百科確認"
+      "instagramSource": "韓文維基百科確認",
+      "instagramFollowers": 50815,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "16",
@@ -820,7 +850,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
       "instagram": "https://www.instagram.com/2geum_j._.j/",
       "instagramHandle": "2geum_j._.j",
-      "instagramSource": "中韓維基百科確認"
+      "instagramSource": "中韓維基百科確認",
+      "instagramFollowers": 115627,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "17",
@@ -865,7 +897,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
       "instagram": "https://www.instagram.com/jjina_v0v/",
       "instagramHandle": "jjina_v0v",
-      "instagramSource": "中韓維基百科確認"
+      "instagramSource": "中韓維基百科確認",
+      "instagramFollowers": 231003,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "18",
@@ -918,7 +952,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
       "instagram": "https://www.instagram.com/1eeyebin_/",
       "instagramHandle": "1eeyebin_",
-      "instagramSource": "中文維基百科確認"
+      "instagramSource": "中文維基百科確認",
+      "instagramFollowers": 279379,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "19",
@@ -965,7 +1001,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
       "instagram": "https://www.instagram.com/kyeyujin/",
       "instagramHandle": "kyeyujin",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 67411,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "20",
@@ -1014,7 +1052,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
       "instagram": "https://www.instagram.com/tjdbs__06/",
       "instagramHandle": "tjdbs__06",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 45926,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "21",
@@ -1070,7 +1110,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE",
       "instagram": "https://www.instagram.com/neck_na_a/",
       "instagramHandle": "neck_na_a",
-      "instagramSource": "中文維基百科確認"
+      "instagramSource": "中文維基百科確認",
+      "instagramFollowers": 260480,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "22",
@@ -1112,7 +1154,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE",
       "instagram": "https://www.instagram.com/ga__hyyun/",
       "instagramHandle": "ga__hyyun",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 13743,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "23",
@@ -1148,7 +1192,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE",
       "instagram": "https://www.instagram.com/naxxyeon/",
       "instagramHandle": "naxxyeon",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 13676,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "24",
@@ -1188,7 +1234,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE",
       "instagram": "https://www.instagram.com/daaaaam__b/",
       "instagramHandle": "daaaaam__b",
-      "instagramSource": "中文維基百科確認"
+      "instagramSource": "中文維基百科確認",
+      "instagramFollowers": 98559,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "25",
@@ -1229,7 +1277,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE",
       "instagram": "https://www.instagram.com/cherish_ys/",
       "instagramHandle": "cherish_ys",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 6915,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "26",
@@ -1283,7 +1333,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk",
       "instagram": "https://www.instagram.com/90_allie/",
       "instagramHandle": "90_allie",
-      "instagramSource": "中文維基百科確認"
+      "instagramSource": "中文維基百科確認",
+      "instagramFollowers": 224581,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "27",
@@ -1324,7 +1376,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk",
       "instagram": "https://www.instagram.com/hajiwon.22/",
       "instagramHandle": "hajiwon.22",
-      "instagramSource": "中文維基百科確認"
+      "instagramSource": "中文維基百科確認",
+      "instagramFollowers": 614813,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "28",
@@ -1374,7 +1428,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk",
       "instagram": "https://www.instagram.com/s2uhan/",
       "instagramHandle": "s2uhan",
-      "instagramSource": "中文維基百科確認"
+      "instagramSource": "中文維基百科確認",
+      "instagramFollowers": 204049,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "29",
@@ -1420,7 +1476,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk",
       "instagram": "https://www.instagram.com/muyaho._.5/",
       "instagramHandle": "muyaho._.5",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 50753,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "30",
@@ -1458,7 +1516,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk",
       "instagram": "https://www.instagram.com/jexxbi/",
       "instagramHandle": "jexxbi",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 169446,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "31",
@@ -1520,7 +1580,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI",
       "instagram": "https://www.instagram.com/mong2_mom/",
       "instagramHandle": "mong2_mom",
-      "instagramSource": "中文維基百科確認"
+      "instagramSource": "中文維基百科確認",
+      "instagramFollowers": 256983,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "32",
@@ -1571,7 +1633,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI",
       "instagram": "https://www.instagram.com/seo_hsss/",
       "instagramHandle": "seo_hsss",
-      "instagramSource": "中韓維基百科確認"
+      "instagramSource": "中韓維基百科確認",
+      "instagramFollowers": 400092,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "33",
@@ -1626,7 +1690,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI",
       "instagram": "https://www.instagram.com/hhhhh__ji/",
       "instagramHandle": "hhhhh__ji",
-      "instagramSource": "中文維基百科確認"
+      "instagramSource": "中文維基百科確認",
+      "instagramFollowers": 81759,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "34",
@@ -1678,7 +1744,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI",
       "instagram": "https://www.instagram.com/ryuhyeonjoo/",
       "instagramHandle": "ryuhyeonjoo",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 41927,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "35",
@@ -1725,7 +1793,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI",
       "instagram": "https://www.instagram.com/ijeyvv/",
       "instagramHandle": "ijeyvv",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 31645,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "36",
@@ -1768,7 +1838,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU",
       "instagram": "https://www.instagram.com/newseoyoon/",
       "instagramHandle": "newseoyoon",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 90039,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "37",
@@ -1815,7 +1887,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU",
       "instagram": "https://www.instagram.com/hxozu.o8/",
       "instagramHandle": "hxozu.o8",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 90272,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "38",
@@ -1866,7 +1940,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU",
       "instagram": "https://www.instagram.com/hyejun_57/",
       "instagramHandle": "hyejun_57",
-      "instagramSource": "中文維基百科確認"
+      "instagramSource": "中文維基百科確認",
+      "instagramFollowers": null,
+      "instagramFollowersUpdatedAt": ""
     },
     {
       "no": "39",
@@ -1908,7 +1984,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU",
       "instagram": "https://www.instagram.com/chacha721/",
       "instagramHandle": "chacha721",
-      "instagramSource": "中文維基百科確認"
+      "instagramSource": "中文維基百科確認",
+      "instagramFollowers": 142836,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "40",
@@ -1956,7 +2034,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU",
       "instagram": "https://www.instagram.com/jjin._.jjin/",
       "instagramHandle": "jjin._.jjin",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 147204,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "41",
@@ -2011,7 +2091,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
       "instagram": "https://www.instagram.com/0_gwlny/",
       "instagramHandle": "0_gwlny",
-      "instagramSource": "中文維基百科確認"
+      "instagramSource": "中文維基百科確認",
+      "instagramFollowers": 121612,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "42",
@@ -2064,7 +2146,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
       "instagram": "https://www.instagram.com/sung_eun216/",
       "instagramHandle": "sung_eun216",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 155420,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "43",
@@ -2111,7 +2195,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
       "instagram": "https://www.instagram.com/siraa_o.o/",
       "instagramHandle": "siraa_o.o",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 36248,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "44",
@@ -2156,7 +2242,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
       "instagram": "https://www.instagram.com/ye__eun._/",
       "instagramHandle": "ye__eun._",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 81559,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "45",
@@ -2203,7 +2291,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
       "instagram": "https://www.instagram.com/mm._.seo_/",
       "instagramHandle": "mm._.seo_",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 23928,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "46",
@@ -2247,7 +2337,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8",
       "instagram": "https://www.instagram.com/angel_youn/",
       "instagramHandle": "angel_youn",
-      "instagramSource": "韓文維基百科確認"
+      "instagramSource": "韓文維基百科確認",
+      "instagramFollowers": 143958,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "47",
@@ -2286,7 +2378,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8",
       "instagram": "https://www.instagram.com/hyeppily___/",
       "instagramHandle": "hyeppily___",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 34997,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "48",
@@ -2334,7 +2428,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8",
       "instagram": "https://www.instagram.com/live_for__me/",
       "instagramHandle": "live_for__me",
-      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認",
+      "instagramFollowers": 203728,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "49",
@@ -2380,7 +2476,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8",
       "instagram": "https://www.instagram.com/hanjieun0603/",
       "instagramHandle": "hanjieun0603",
-      "instagramSource": "中文維基百科確認"
+      "instagramSource": "中文維基百科確認",
+      "instagramFollowers": 556693,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     },
     {
       "no": "50",
@@ -2432,7 +2530,9 @@ window.CHEER_DATA = {
       "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8",
       "instagram": "https://www.instagram.com/sy030_905/",
       "instagramHandle": "sy030_905",
-      "instagramSource": "韓文維基百科確認"
+      "instagramSource": "韓文維基百科確認",
+      "instagramFollowers": 147266,
+      "instagramFollowersUpdatedAt": "2026-12-29"
     }
   ],
   "rankingSnapshot": {

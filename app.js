@@ -489,9 +489,9 @@
     if (c.instagram && c.instagramHandle) {
       els.dlgIgLink.hidden = false;
       els.dlgIgLink.href = c.instagram;
-      els.dlgIgLink.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>Instagram @${escapeHtml(c.instagramHandle)}`;
+      els.dlgIgLink.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>Instagram @${escapeHtml(c.instagramHandle)}${c.instagramFollowers != null ? `・${Number(c.instagramFollowers).toLocaleString("zh-TW")} 粉絲` : ""}`;
       els.dlgIgNote.hidden = false;
-      els.dlgIgNote.textContent = `IG 來源：${c.instagramSource}（因 Instagram 未登入限制，建議點擊後於裝置內開啟確認最新狀態）`;
+      els.dlgIgNote.textContent = c.instagramFollowers != null ? `IG 粉絲 ${Number(c.instagramFollowers).toLocaleString("zh-TW")} 人（${c.instagramFollowersUpdatedAt} 查得）・來源：${c.instagramSource}` : `IG 粉絲數暫無法取得・來源：${c.instagramSource}`;
     } else {
       els.dlgIgLink.hidden = true;
       els.dlgIgNote.hidden = false;
