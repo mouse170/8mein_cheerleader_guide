@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2026 EIGHTMEIN 啦啦隊之星大賞｜10 球團 50 位候選人中文介紹指南</title>
+  <meta name="description" content="整理自 2026 EIGHTMEIN（팔색미인）× OSEN 啦啦隊之星大賞官方名單，完整收錄 KBO 10 球團 50 位候選人繁體中文介紹、出生年、身高、經紀公司、歷屆應援球團與即時 TOP 10 排名。" />
+  <meta property="og:title" content="2026 EIGHTMEIN 啦啦隊之星大賞｜50 位候選人中文介紹指南" />
+  <meta property="og:description" content="KBO 10 球團 50 位啦啦隊候選人完整繁體中文檔案、即時得票率排行榜與旅台應援篩選。" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2316161a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-weight='900' font-size='28'%3E8M%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="回到頁首">
+        <span class="brand-mark" aria-hidden="true">8M</span>
+        <span class="brand-text">
+          <strong>2026 啦啦隊之星大賞</strong>
+          <small>候選人中文圖鑑</small>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="頁面導覽">
+        <a href="#ranking">即時排行</a>
+        <a href="#roster">候選人名單</a>
+        <a href="#rules">投票規則</a>
+        <a class="btn-nav-vote" href="https://8mein.com/layout/cheer.html" target="_blank" rel="noopener noreferrer">
+          前往官方投票
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">CHEERLEADER STAR × EIGHTMEIN（팔색미인）</p>
+          <h1>2026 韓職啦啦隊之星大賞<br />50 位候選人完整圖鑑</h1>
+          <p class="hero-desc">
+            由韓國保養品牌 EIGHTMEIN 與 OSEN 共同舉辦，集結 KBO 10 支職業棒球隊各推薦 5 名代表成員，共計 50 位候選人。本站提供繁體中文姓名對照、基本檔案、歷屆應援球團、旅台經歷篩選與即時 TOP 10 得票率追蹤。
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#roster">瀏覽 50 位候選人</a>
+            <a class="btn-secondary" href="https://8mein.com/layout/cheer.html" target="_blank" rel="noopener noreferrer">開啟韓文官方投票頁</a>
+          </div>
+        </div>
+        <div class="hero-stats" aria-label="活動核心資訊">
+          <div class="stat-card">
+            <span class="stat-label">投票期間</span>
+            <strong class="stat-value">12.11 – 12.30</strong>
+            <span class="stat-sub">2026 年韓國時間 23:59 截止</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">參賽規模</span>
+            <strong class="stat-value">10 隊 50 人</strong>
+            <span class="stat-sub" id="twCountStat">含 13 位具台灣聯賽應援資歷</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">總獎金</span>
+            <strong class="stat-value">1,000 萬韓元</strong>
+            <span class="stat-sub">冠軍 500 萬、亞軍 300 萬、季軍 200 萬</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">投票規則</span>
+            <strong class="stat-value">每日 3 票</strong>
+            <span class="stat-sub">需登入 EIGHTMEIN 官網，每日 0 時重置</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ranking" class="section ranking-section" aria-labelledby="ranking-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">LIVE RANKING</p>
+            <h2 id="ranking-heading">即時得票率 TOP 10</h2>
+          </div>
+          <div class="ranking-meta">
+            <span id="rankingStatus" class="status-pill">資料時間：載入中</span>
+            <button type="button" id="refreshRankingBtn" class="btn-ghost">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36L21 8"/><path d="M21 3v5h-5"/></svg>
+              重新整理
+            </button>
+          </div>
+        </div>
+
+        <div id="podiumGrid" class="podium-grid" aria-label="前三名"></div>
+        <div id="runnerUpList" class="runner-up-list" aria-label="第 4 至 10 名"></div>
+        <p class="ranking-note">說明：官方僅公開得票率百分比，不公開實際總票數。頁面優先向官方排行榜介面同步最新數據，若連線失敗則顯示最後快照。</p>
+      </div>
+    </section>
+
+    <section id="roster" class="section roster-section" aria-labelledby="roster-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">ALL 50 CANDIDATES</p>
+            <h2 id="roster-heading">10 球團候選人名單</h2>
+          </div>
+          <p class="result-count" id="resultCount" aria-live="polite">顯示 50 / 50 位</p>
+        </div>
+
+        <div class="controls-panel" role="region" aria-label="篩選與搜尋工具">
+          <div class="team-tabs" id="teamTabs" role="tablist" aria-label="依球團篩選"></div>
+
+          <div class="controls-row">
+            <label class="search-box" aria-label="搜尋候選人">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input id="searchInput" type="search" placeholder="搜尋中文名、韓文名、球團、經紀公司或歷屆隊伍" autocomplete="off" />
+            </label>
+
+            <div class="quick-filters" role="group" aria-label="快速條件">
+              <button type="button" class="chip-btn" data-filter="all" aria-pressed="true">全部名單</button>
+              <button type="button" class="chip-btn" data-filter="top10" aria-pressed="false">TOP 10</button>
+              <button type="button" class="chip-btn" data-filter="taiwan" aria-pressed="false">具台灣經歷</button>
+              <button type="button" class="chip-btn" data-filter="picks" aria-pressed="false">我的模擬 3 票</button>
+            </div>
+
+            <label class="sort-box">
+              <span>排序</span>
+              <select id="sortSelect" aria-label="排序方式">
+                <option value="no">官方編號（01–50）</option>
+                <option value="rank">即時得票率排名</option>
+                <option value="birthDesc">年齡（由輕到長）</option>
+                <option value="birthAsc">年齡（由長到輕）</option>
+                <option value="heightDesc">身高（由高到矮）</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div id="teamBanner" class="team-banner" hidden></div>
+
+        <div id="candidateGrid" class="candidate-grid" aria-live="polite"></div>
+
+        <div id="emptyState" class="empty-state" hidden>
+          <p>找不到符合目前篩選條件的候選人。</p>
+          <button type="button" id="resetFiltersBtn" class="btn-secondary">重設所有篩選條件</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="rules" class="section rules-section" aria-labelledby="rules-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">VOTING GUIDE</p>
+            <h2 id="rules-heading">官方獎項與投票須知</h2>
+          </div>
+        </div>
+        <div class="rules-grid">
+          <article class="rule-card">
+            <h3>獎項配置</h3>
+            <ul class="rule-list">
+              <li><strong>人氣第 1 名：</strong>獎金 500 萬韓元與 EIGHTMEIN 特別禮盒</li>
+              <li><strong>人氣第 2 名：</strong>獎金 300 萬韓元與 EIGHTMEIN 特別禮盒</li>
+              <li><strong>人氣第 3 名：</strong>獎金 200 萬韓元與 EIGHTMEIN 明星精華系列</li>
+              <li><strong>粉絲抽獎：</strong>參與投票會員隨機抽出 20 名贈送品牌禮盒</li>
+            </ul>
+          </article>
+          <article class="rule-card">
+            <h3>投票方式與限制</h3>
+            <ul class="rule-list">
+              <li><strong>參與資格：</strong>僅限 EIGHTMEIN 官網註冊並登入之會員（非會員無法投票）</li>
+              <li><strong>每日票數：</strong>每個帳號每天最多可投 3 位不同候選人（不可重複投同一人），每日 0 時重置</li>
+              <li><strong>裝置限制：</strong>同一裝置（瀏覽器）每日僅限 1 個帳號進行投票</li>
+              <li><strong>結果公布：</strong>預計於 2026 年 12 月 31 日公告結果</li>
+            </ul>
+          </article>
+          <article class="rule-card">
+            <h3>如何在本站先選好 3 票？</h3>
+            <p class="rule-paragraph">
+              因為實際投票必須前往韓文官方網站登入，您可以在每張候選人卡片點擊「加入選票」先記下心目中的今日 3 人，選完後點擊右下角選票列即可快速對照韓文姓名並前往官網完成投票。
+            </p>
+            <a class="btn-primary rule-cta" href="https://8mein.com/layout/cheer.html" target="_blank" rel="noopener noreferrer">前往 EIGHTMEIN 官方投票頁</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        本站為非官方繁體中文介紹指南，候選人名單、基本檔案、照片與影片連結皆整理自
+        <a href="https://8mein.com/layout/cheer.html" target="_blank" rel="noopener noreferrer">EIGHTMEIN 官方投票活動頁</a>
+        與 OSEN 公開資訊，照片與肖像權歸原權利人與所屬球團所有。
+      </p>
+      <p class="footer-note">中文譯名若有慣用正名差異（部分新生代成員採音譯），以台灣球團或本人官方公告為準。</p>
+    </div>
+  </footer>
+
+  <!-- Floating ballot bar -->
+  <aside id="ballotBar" class="ballot-bar" aria-label="我的今日 3 票模擬清單" hidden>
+    <div class="ballot-inner">
+      <div class="ballot-info">
+        <strong>我的今日選票（<span id="ballotCount">0</span>/3）</strong>
+        <div id="ballotChips" class="ballot-chips"></div>
+      </div>
+      <div class="ballot-actions">
+        <button type="button" id="clearBallotBtn" class="btn-ghost btn-sm">清空</button>
+        <a class="btn-primary btn-sm" href="https://8mein.com/layout/cheer.html" target="_blank" rel="noopener noreferrer">對照官網投票</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Candidate detail dialog -->
+  <dialog id="detailDialog" class="detail-dialog" aria-labelledby="dlgName">
+    <div class="dlg-shell">
+      <div class="dlg-topbar">
+        <span id="dlgBadge" class="dlg-badge">No.01</span>
+        <div class="dlg-nav-actions">
+          <button type="button" id="dlgPrevBtn" class="icon-btn" aria-label="查看上一位候選人">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button type="button" id="dlgNextBtn" class="icon-btn" aria-label="查看下一位候選人">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+          <button type="button" id="dlgCloseBtn" class="icon-btn close-btn" aria-label="關閉視窗">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="dlg-body">
+        <div class="dlg-media">
+          <div class="dlg-main-photo-wrap">
+            <img id="dlgMainImg" src="" alt="" />
+          </div>
+          <div id="dlgThumbs" class="dlg-thumbs" aria-label="更多照片"></div>
+        </div>
+
+        <div class="dlg-content">
+          <div class="dlg-title-row">
+            <div>
+              <p id="dlgTeamLabel" class="dlg-team-label"></p>
+              <h2 id="dlgName"></h2>
+              <p id="dlgKrName" class="dlg-kr-name"></p>
+            </div>
+            <div id="dlgRankTag" class="dlg-rank-tag" hidden></div>
+          </div>
+
+          <p id="dlgBio" class="dlg-bio"></p>
+
+          <dl class="dlg-facts">
+            <div>
+              <dt>出生年份</dt>
+              <dd id="dlgBirth"></dd>
+            </div>
+            <div>
+              <dt>身高</dt>
+              <dd id="dlgHeight"></dd>
+            </div>
+            <div>
+              <dt>經紀公司</dt>
+              <dd id="dlgAgency"></dd>
+            </div>
+            <div>
+              <dt>所屬球團</dt>
+              <dd id="dlgTeam"></dd>
+            </div>
+          </dl>
+
+          <div class="dlg-section">
+            <h3>歷屆主要應援球團</h3>
+            <div id="dlgHistory" class="history-tags"></div>
+          </div>
+
+          <div class="dlg-actions">
+            <button type="button" id="dlgPickBtn" class="btn-primary"></button>
+            <a id="dlgVideoLink" class="btn-secondary" href="#" target="_blank" rel="noopener noreferrer">觀看球團應援影片</a>
+            <a class="btn-ghost" href="https://8mein.com/layout/cheer.html" target="_blank" rel="noopener noreferrer">前往官網投票</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
