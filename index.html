@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261229-almanac4" />
+  <link rel="stylesheet" href="styles.css?v=20261229-grid9b" />
 </head>
 <body>
   <header class="site-header">
@@ -128,7 +128,6 @@
               <button type="button" class="chip-btn" data-filter="top10" aria-pressed="false">TOP 10</button>
               <button type="button" class="chip-btn" data-filter="taiwan" aria-pressed="false">具台灣經歷</button>
               <button type="button" class="chip-btn" data-filter="hasIg" aria-pressed="false">有已驗證 IG</button>
-              <button type="button" class="chip-btn" data-filter="picks" aria-pressed="false">我的模擬 3 票</button>
             </div>
 
             <label class="sort-box">
@@ -198,7 +197,7 @@
             <li><strong>結果公布：</strong>預計於 2026 年 12 月 31 日公告結果。</li>
           </ul>
           <p class="rule-paragraph">
-            實際投票必須前往韓文官方網站登入。您可以在本站先將心目中的 3 位人選加入模擬選票列，再對照韓文姓名一次前往官網完成投票。
+            實際投票必須前往韓文官方網站登入。本站提供候選人中文檔案、已驗證 IG 連結與即時排名，方便您挑選後直接前往官網完成投票。
           </p>
           <a class="btn-primary" href="https://8mein.com/layout/cheer.html" target="_blank" rel="noopener noreferrer">前往 EIGHTMEIN 官方投票頁</a>
         </div>
@@ -221,25 +220,14 @@
     </div>
   </footer>
 
-  <!-- Floating ballot bar -->
-  <aside id="ballotBar" class="ballot-bar" aria-label="我的今日 3 票模擬清單" hidden>
-    <div class="ballot-inner">
-      <div class="ballot-info">
-        <strong>我的今日選票（<span id="ballotCount">0</span>/3）</strong>
-        <div id="ballotChips" class="ballot-chips"></div>
-      </div>
-      <div class="ballot-actions">
-        <button type="button" id="clearBallotBtn" class="btn-on-dark btn-sm">清空</button>
-        <a class="btn-primary btn-sm" href="https://8mein.com/layout/cheer.html" target="_blank" rel="noopener noreferrer">對照官網投票</a>
-      </div>
-    </div>
-  </aside>
-
   <!-- Candidate detail dialog -->
   <dialog id="detailDialog" class="detail-dialog" aria-labelledby="dlgName">
-    <div class="dlg-shell">
+    <div class="dlg-shell" id="dlgShell">
       <div class="dlg-topbar">
-        <span id="dlgBadge" class="dlg-badge">1 號</span>
+        <div class="dlg-topbar-left">
+          <span id="dlgBadge" class="dlg-badge">1 號</span>
+          <span class="dlg-swipe-hint">左右滑動切換</span>
+        </div>
         <div class="dlg-nav-actions">
           <button type="button" id="dlgPrevBtn" class="icon-btn" aria-label="查看上一位候選人">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 18-6-6 6-6"/></svg>
@@ -256,7 +244,7 @@
       <div class="dlg-body">
         <div class="dlg-media">
           <div class="dlg-main-photo-wrap">
-            <img id="dlgMainImg" src="" alt="" />
+            <img id="dlgMainImg" src="" alt="" draggable="false" />
           </div>
           <div id="dlgThumbs" class="dlg-thumbs" aria-label="更多照片"></div>
         </div>
@@ -302,9 +290,8 @@
           </div>
 
           <div class="dlg-actions">
-            <button type="button" id="dlgPickBtn" class="btn-primary"></button>
-            <a id="dlgVideoLink" class="btn-secondary" href="#" target="_blank" rel="noopener noreferrer">觀看球團應援影片</a>
-            <a class="btn-text-link" href="https://8mein.com/layout/cheer.html" target="_blank" rel="noopener noreferrer">前往官網投票</a>
+            <a id="dlgVideoLink" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">觀看球團應援影片</a>
+            <a class="btn-secondary" href="https://8mein.com/layout/cheer.html" target="_blank" rel="noopener noreferrer">前往官網投票</a>
           </div>
           <p id="dlgIgNote" class="dlg-ig-note" hidden></p>
         </div>
@@ -313,6 +300,6 @@
   </dialog>
 
   <script src="data.js"></script>
-  <script src="app.js?v=20261229-almanac4"></script>
+  <script src="app.js?v=20261229-grid9b"></script>
 </body>
 </html>

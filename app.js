@@ -2,9 +2,6 @@
   const DATA = window.CHEER_DATA;
   if (!DATA) return;
 
-  const STORAGE_KEY = "eightmein_2026_ballot_picks";
-  const MAX_PICKS = 3;
-
   const teamsById = new Map(DATA.teams.map((t) => [t.id, t]));
   const byNo = new Map(DATA.candidates.map((c) => [c.no, c]));
 
@@ -16,7 +13,6 @@
     tag: "all",
     ranking: DATA.rankingSnapshot || { updatedAt: "", top: [] },
     rankingMap: new Map(),
-    picks: loadPicks(),
     activeList: [],
     activeIndex: -1,
   };
@@ -28,25 +24,6 @@
     });
   }
   syncRankingMap();
-
-  function loadPicks() {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (!raw) return [];
-      const arr = JSON.parse(raw);
-      return Array.isArray(arr) ? arr.filter((no) => byNo.has(no)).slice(0, MAX_PICKS) : [];
-    } catch {
-      return [];
-    }
-  }
-
-  function savePicks() {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.picks));
-    } catch {
-      // Ignore storage quota / privacy mode errors
-    }
-  }
 
   function focusPosition(c) {
     const [fx, fy] = Array.isArray(c.focus) ? c.focus : [0.5, 0.24];
@@ -103,11 +80,8 @@
     resultCount: document.getElementById("resultCount"),
     emptyState: document.getElementById("emptyState"),
     resetFiltersBtn: document.getElementById("resetFiltersBtn"),
-    ballotBar: document.getElementById("ballotBar"),
-    ballotCount: document.getElementById("ballotCount"),
-    ballotChips: document.getElementById("ballotChips"),
-    clearBallotBtn: document.getElementById("clearBallotBtn"),
     dialog: document.getElementById("detailDialog"),
+    dlgShell: document.getElementById("dlgShell"),
     dlgBadge: document.getElementById("dlgBadge"),
     dlgMainImg: document.getElementById("dlgMainImg"),
     dlgThumbs: document.getElementById("dlgThumbs"),
@@ -121,7 +95,6 @@
     dlgAgency: document.getElementById("dlgAgency"),
     dlgTeam: document.getElementById("dlgTeam"),
     dlgHistory: document.getElementById("dlgHistory"),
-    dlgPickBtn: document.getElementById("dlgPickBtn"),
     dlgIgLink: document.getElementById("dlgIgLink"),
     dlgIgNote: document.getElementById("dlgIgNote"),
     dlgVideoLink: document.getElementById("dlgVideoLink"),
@@ -317,7 +290,6 @@
       if (state.quickFilter === "top10" && !state.rankingMap.has(c.no)) return false;
       if (state.quickFilter === "taiwan" && !c.hasTaiwan) return false;
       if (state.quickFilter === "hasIg" && !c.instagram) return false;
-      if (state.quickFilter === "picks" && !state.picks.includes(c.no)) return false;
       if (state.tag !== "all" && !candidateTags(c).includes(state.tag)) return false;
       if (q) {
         const haystack = [
@@ -379,16 +351,18 @@
     els.candidateGrid.innerHTML = list
       .map((c) => {
         const rk = state.rankingMap.get(c.no);
-        const picked = state.picks.includes(c.no);
+        const igAction = c.instagram
+          ? `<a class="btn-pick btn-card-ig" href="${escapeHtml(c.instagram)}" target="_blank" rel="noopener noreferrer" aria-label="前往 ${escapeHtml(c.name)} 的 Instagram">IG</a>`
+          : `<span class="btn-pick is-disabled" aria-disabled="true">無 IG</span>`;
         return `
-          <article class="card ${picked ? "is-picked" : ""}" style="--team-color:${c.teamColor}">
+          <article class="card" style="--team-color:${c.teamColor}">
             <button type="button" class="card-media" data-open-no="${c.no}" aria-label="查看 ${escapeHtml(c.name)} 詳細資料">
               <img src="${escapeHtml(c.photo)}" alt="${escapeHtml(c.name)}（${escapeHtml(c.krName)}）" style="object-position:${focusPosition(c)}" loading="lazy" />
               <span class="card-badges">
                 <span class="badge-no">${c.noNum} 號</span>
                 ${rk ? `<span class="badge-rank">第 ${rk.rank} 名 · ${Number(rk.share).toFixed(1)}%</span>` : ""}
               </span>
-              ${c.hasTaiwan ? `<span class="card-tw-tag">旅台應援經歷</span>` : ""}
+              ${c.hasTaiwan ? `<span class="card-tw-tag">旅台經歷</span>` : ""}
             </button>
             <div class="card-head">
               <h3 class="card-name">${escapeHtml(c.name)}</h3>
@@ -398,14 +372,12 @@
               <span class="card-team-pill">${escapeHtml(c.teamName)}</span>
               <span class="card-meta">${escapeHtml(c.birthYear ? `${c.birthYear} 年生` : "生年未公開")} · ${escapeHtml(formatHeight(c))}</span>
               <span class="card-agency">經紀公司：${escapeHtml(c.agency)}</span>
-              ${c.instagramFollowers != null ? `<span class="card-agency">IG 粉絲：${Number(c.instagramFollowers).toLocaleString("zh-TW")}</span>` : ""}
+              ${c.instagramFollowers != null ? `<span class="card-followers">IG ${Number(c.instagramFollowers).toLocaleString("zh-TW")}</span>` : ""}
               <span class="card-tags">${candidateTags(c).filter((t) => tagCounts.get(t) >= 2).slice(0, 3).map((t) => `<button type="button" class="tag-chip" data-tag="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join("")}</span>
             </div>
             <div class="card-actions">
               <button type="button" class="btn-detail" data-open-no="${c.no}">完整介紹</button>
-              <button type="button" class="btn-pick" data-pick-no="${c.no}" aria-pressed="${picked}">
-                ${picked ? "已選入" : "加入選票"}
-              </button>
+              ${igAction}
             </div>
           </article>
         `;
@@ -415,62 +387,9 @@
     els.candidateGrid.querySelectorAll("[data-open-no]").forEach((btn) => {
       btn.addEventListener("click", () => openDialogByNo(btn.dataset.openNo));
     });
-    els.candidateGrid.querySelectorAll("[data-pick-no]").forEach((btn) => {
-      btn.addEventListener("click", () => togglePick(btn.dataset.pickNo));
-    });
-  }
-
-  // Simulated 3-vote ballot
-  function togglePick(no) {
-    const idx = state.picks.indexOf(no);
-    if (idx !== -1) {
-      state.picks.splice(idx, 1);
-    } else {
-      if (state.picks.length >= MAX_PICKS) {
-        alert(`每日投票上限為 ${MAX_PICKS} 位不同候選人，請先移除其中一位再新增。`);
-        return;
-      }
-      state.picks.push(no);
-    }
-    savePicks();
-    renderBallotBar();
-    renderCandidates();
-    if (els.dialog.open && state.activeIndex >= 0) {
-      const current = state.activeList[state.activeIndex] || byNo.get(no);
-      if (current) updateDialogPickBtn(current.no);
-    }
-  }
-
-  function renderBallotBar() {
-    if (state.picks.length === 0) {
-      els.ballotBar.hidden = true;
-      return;
-    }
-    els.ballotBar.hidden = false;
-    els.ballotCount.textContent = String(state.picks.length);
-    els.ballotChips.innerHTML = state.picks
-      .map((no) => {
-        const c = byNo.get(no);
-        if (!c) return "";
-        return `
-          <span class="ballot-chip">
-            ${escapeHtml(c.name)} (${escapeHtml(c.krName)})
-            <button type="button" data-remove-no="${c.no}" aria-label="移除 ${escapeHtml(c.name)}">×</button>
-          </span>
-        `;
-      })
-      .join("");
-    els.ballotChips.querySelectorAll("[data-remove-no]").forEach((btn) => {
-      btn.addEventListener("click", () => togglePick(btn.dataset.removeNo));
-    });
   }
 
   // Native <dialog> modal
-  function updateDialogPickBtn(no) {
-    const picked = state.picks.includes(no);
-    els.dlgPickBtn.textContent = picked ? "已加入今日選票（點擊移除）" : "加入今日模擬 3 票";
-    els.dlgPickBtn.classList.toggle("is-picked", picked);
-  }
 
   function openDialogByNo(no) {
     const idxInActive = state.activeList.findIndex((c) => c.no === no);
@@ -572,9 +491,6 @@
       });
     });
 
-    updateDialogPickBtn(c.no);
-    els.dlgPickBtn.onclick = () => togglePick(c.no);
-
     if (!els.dialog.open) {
       els.dialog.showModal();
     }
@@ -584,6 +500,12 @@
     if (!state.activeList.length || state.activeIndex < 0) return;
     const nextIdx = (state.activeIndex + delta + state.activeList.length) % state.activeList.length;
     openDialogByNo(state.activeList[nextIdx].no);
+    if (els.dlgShell) {
+      els.dlgShell.classList.remove("slide-next", "slide-prev");
+      void els.dlgShell.offsetWidth;
+      els.dlgShell.classList.add(delta > 0 ? "slide-next" : "slide-prev");
+    }
+    els.dialog.scrollTop = 0;
   }
 
   // Wire global controls
@@ -634,13 +556,6 @@
 
   els.refreshRankingBtn.addEventListener("click", () => fetchLiveRanking(true));
 
-  els.clearBallotBtn.addEventListener("click", () => {
-    state.picks = [];
-    savePicks();
-    renderBallotBar();
-    renderCandidates();
-  });
-
   els.dlgPrevBtn.addEventListener("click", () => stepDialog(-1));
   els.dlgNextBtn.addEventListener("click", () => stepDialog(1));
   els.dlgCloseBtn.addEventListener("click", () => els.dialog.close());
@@ -661,6 +576,37 @@
       e.preventDefault();
       stepDialog(1);
     }
+  });
+
+  // Swipe / drag navigation inside dialog (left = next, right = previous)
+  let swipeStartX = 0;
+  let swipeStartY = 0;
+  let swipeActive = false;
+  let swipePointerId = null;
+  els.dialog.addEventListener("pointerdown", (e) => {
+    if (!e.isPrimary) return;
+    if (e.target.closest(".dlg-thumbs, a, button, input, select")) {
+      swipeActive = false;
+      return;
+    }
+    swipeActive = true;
+    swipePointerId = e.pointerId;
+    swipeStartX = e.clientX;
+    swipeStartY = e.clientY;
+  });
+  els.dialog.addEventListener("pointerup", (e) => {
+    if (!swipeActive || e.pointerId !== swipePointerId) return;
+    swipeActive = false;
+    swipePointerId = null;
+    const dx = e.clientX - swipeStartX;
+    const dy = e.clientY - swipeStartY;
+    if (Math.abs(dx) >= 52 && Math.abs(dx) > Math.abs(dy) * 1.3) {
+      stepDialog(dx < 0 ? 1 : -1);
+    }
+  });
+  els.dialog.addEventListener("pointercancel", () => {
+    swipeActive = false;
+    swipePointerId = null;
   });
 
   function initMotion() {
@@ -694,7 +640,6 @@
   renderTeamTabs();
   renderTeamBanner();
   renderCandidates();
-  renderBallotBar();
   initMotion();
   fetchLiveRanking(false);
 })();
