@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261229-grid9b" />
+  <link rel="stylesheet" href="styles.css?v=20261229-cloud" />
 </head>
 <body>
   <header class="site-header">
@@ -147,6 +147,14 @@
             </label>
           </div>
         </div>
+
+        <section class="tag-cloud-panel" aria-label="最多共通點標籤雲">
+          <div class="tag-cloud-head">
+            <h3>最多共通點標籤雲</h3>
+            <button type="button" id="clearTagBtn" class="tag-cloud-clear" hidden>清除標籤篩選</button>
+          </div>
+          <div id="tagCloud" class="tag-cloud" role="group" aria-label="點擊標籤篩選候選人"></div>
+        </section>
 
         <div id="teamBanner" class="team-banner" hidden></div>
 
@@ -289,6 +297,11 @@
             <div id="dlgHistory" class="history-tags"></div>
           </div>
 
+          <div class="dlg-section">
+            <h3>共通點標籤</h3>
+            <div id="dlgTags" class="dlg-tags"></div>
+          </div>
+
           <div class="dlg-actions">
             <a id="dlgVideoLink" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">觀看球團應援影片</a>
             <a class="btn-secondary" href="https://8mein.com/layout/cheer.html" target="_blank" rel="noopener noreferrer">前往官網投票</a>
@@ -300,6 +313,6 @@
   </dialog>
 
   <script src="data.js"></script>
-  <script src="app.js?v=20261229-grid9b"></script>
+  <script src="app.js?v=20261229-cloud"></script>
 </body>
 </html>

@@ -75,6 +75,8 @@
     searchInput: document.getElementById("searchInput"),
     sortSelect: document.getElementById("sortSelect"),
     tagSelect: document.getElementById("tagSelect"),
+    tagCloud: document.getElementById("tagCloud"),
+    clearTagBtn: document.getElementById("clearTagBtn"),
     teamBanner: document.getElementById("teamBanner"),
     candidateGrid: document.getElementById("candidateGrid"),
     resultCount: document.getElementById("resultCount"),
@@ -95,6 +97,7 @@
     dlgAgency: document.getElementById("dlgAgency"),
     dlgTeam: document.getElementById("dlgTeam"),
     dlgHistory: document.getElementById("dlgHistory"),
+    dlgTags: document.getElementById("dlgTags"),
     dlgIgLink: document.getElementById("dlgIgLink"),
     dlgIgNote: document.getElementById("dlgIgNote"),
     dlgVideoLink: document.getElementById("dlgVideoLink"),
@@ -103,10 +106,44 @@
     dlgCloseBtn: document.getElementById("dlgCloseBtn"),
   };
 
+  function renderTagCloud() {
+    if (!els.tagCloud) return;
+    const topTags = commonTags.slice(0, 18);
+    if (!topTags.length) return;
+    const maxCount = topTags[0][1];
+    const minCount = topTags[topTags.length - 1][1];
+    const span = Math.max(1, maxCount - minCount);
+
+    els.tagCloud.innerHTML = topTags
+      .map(([tag, count]) => {
+        const ratio = (count - minCount) / span;
+        const tier = ratio >= 0.72 ? 4 : ratio >= 0.44 ? 3 : ratio >= 0.2 ? 2 : 1;
+        const active = state.tag === tag;
+        return `<button type="button" class="cloud-tag tier-${tier}" data-cloud-tag="${escapeHtml(tag)}" aria-pressed="${active}"><span>${escapeHtml(tag)}</span><span class="cloud-count">${count}</span></button>`;
+      })
+      .join("");
+
+    if (els.clearTagBtn) {
+      els.clearTagBtn.hidden = state.tag === "all";
+    }
+  }
+
+  function applyTagFilter(tag, scrollToRoster = false) {
+    state.tag = tag;
+    if (els.tagSelect) els.tagSelect.value = tag;
+    renderTagCloud();
+    renderCandidates();
+    if (scrollToRoster) {
+      const rosterEl = document.getElementById("roster");
+      if (rosterEl) rosterEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
   function initStats() {
     if (els.tagSelect) {
       els.tagSelect.innerHTML = `<option value="all">全部共通點</option>` + commonTags.map(([t, n]) => `<option value="${escapeHtml(t)}">${escapeHtml(t)}（${n} 位）</option>`).join("");
     }
+    renderTagCloud();
     const twCount = DATA.candidates.filter((c) => c.hasTaiwan).length;
     if (els.twCountStat) {
       els.twCountStat.textContent = `含 ${twCount} 位具台灣聯賽應援資歷`;
@@ -370,10 +407,8 @@
             </div>
             <div class="card-body">
               <span class="card-team-pill">${escapeHtml(c.teamName)}</span>
+              <span class="card-followers">${c.instagramFollowers != null ? `IG ${Number(c.instagramFollowers).toLocaleString("zh-TW")}` : "IG 粉絲未公開"}</span>
               <span class="card-meta">${escapeHtml(c.birthYear ? `${c.birthYear} 年生` : "生年未公開")} · ${escapeHtml(formatHeight(c))}</span>
-              <span class="card-agency">經紀公司：${escapeHtml(c.agency)}</span>
-              ${c.instagramFollowers != null ? `<span class="card-followers">IG ${Number(c.instagramFollowers).toLocaleString("zh-TW")}</span>` : ""}
-              <span class="card-tags">${candidateTags(c).filter((t) => tagCounts.get(t) >= 2).slice(0, 3).map((t) => `<button type="button" class="tag-chip" data-tag="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join("")}</span>
             </div>
             <div class="card-actions">
               <button type="button" class="btn-detail" data-open-no="${c.no}">完整介紹</button>
@@ -431,6 +466,21 @@
             )
             .join("")
         : `<span class="history-tag">暫無其他公開歷屆紀錄</span>`;
+
+    if (els.dlgTags) {
+      const cTags = candidateTags(c)
+        .filter((t) => (tagCounts.get(t) || 0) >= 2)
+        .sort((a, b) => (tagCounts.get(b) || 0) - (tagCounts.get(a) || 0));
+      els.dlgTags.innerHTML = cTags.length
+        ? cTags
+            .map((t) => {
+              const cnt = tagCounts.get(t) || 0;
+              const active = state.tag === t;
+              return `<button type="button" class="dlg-tag-btn" data-dlg-tag="${escapeHtml(t)}" aria-pressed="${active}"><span>${escapeHtml(t)}</span><span class="dlg-tag-count">${cnt}</span></button>`;
+            })
+            .join("")
+        : `<span class="history-tag">暫無共通點標籤</span>`;
+    }
 
     if (c.instagram && c.instagramHandle) {
       const followersText = c.instagramFollowers != null ? Number(c.instagramFollowers).toLocaleString("zh-TW") : "";
@@ -524,14 +574,27 @@
     renderCandidates();
   });
 
-  els.candidateGrid.addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-tag]");
-    if (!btn) return;
-    state.tag = btn.dataset.tag;
-    if (els.tagSelect) els.tagSelect.value = state.tag;
-    renderCandidates();
-  });
-  if (els.tagSelect) els.tagSelect.addEventListener("change", (e) => { state.tag = e.target.value; renderCandidates(); });
+  if (els.tagCloud) {
+    els.tagCloud.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-cloud-tag]");
+      if (!btn) return;
+      const tag = btn.dataset.cloudTag;
+      applyTagFilter(state.tag === tag ? "all" : tag, false);
+    });
+  }
+  if (els.clearTagBtn) {
+    els.clearTagBtn.addEventListener("click", () => applyTagFilter("all", false));
+  }
+  if (els.dlgTags) {
+    els.dlgTags.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-dlg-tag]");
+      if (!btn) return;
+      const tag = btn.dataset.dlgTag;
+      els.dialog.close();
+      applyTagFilter(tag, true);
+    });
+  }
+  if (els.tagSelect) els.tagSelect.addEventListener("change", (e) => applyTagFilter(e.target.value, false));
   els.sortSelect.addEventListener("change", (e) => {
     state.sort = e.target.value;
     renderCandidates();
@@ -549,6 +612,7 @@
     document.querySelectorAll(".chip-btn").forEach((b) => {
       b.setAttribute("aria-pressed", String(b.dataset.filter === "all"));
     });
+    renderTagCloud();
     renderTeamTabs();
     renderTeamBanner();
     renderCandidates();
