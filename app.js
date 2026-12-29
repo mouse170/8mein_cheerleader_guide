@@ -104,6 +104,8 @@
     dlgTeam: document.getElementById("dlgTeam"),
     dlgHistory: document.getElementById("dlgHistory"),
     dlgPickBtn: document.getElementById("dlgPickBtn"),
+    dlgIgLink: document.getElementById("dlgIgLink"),
+    dlgIgNote: document.getElementById("dlgIgNote"),
     dlgVideoLink: document.getElementById("dlgVideoLink"),
     dlgPrevBtn: document.getElementById("dlgPrevBtn"),
     dlgNextBtn: document.getElementById("dlgNextBtn"),
@@ -264,6 +266,7 @@
       if (state.teamId !== "all" && c.teamId !== state.teamId) return false;
       if (state.quickFilter === "top10" && !state.rankingMap.has(c.no)) return false;
       if (state.quickFilter === "taiwan" && !c.hasTaiwan) return false;
+      if (state.quickFilter === "hasIg" && !c.instagram) return false;
       if (state.quickFilter === "picks" && !state.picks.includes(c.no)) return false;
       if (q) {
         const haystack = [
@@ -453,6 +456,18 @@
             )
             .join("")
         : `<span class="history-tag">暫無其他公開歷屆紀錄</span>`;
+
+    if (c.instagram && c.instagramHandle) {
+      els.dlgIgLink.hidden = false;
+      els.dlgIgLink.href = c.instagram;
+      els.dlgIgLink.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>Instagram @${escapeHtml(c.instagramHandle)}`;
+      els.dlgIgNote.hidden = false;
+      els.dlgIgNote.textContent = `IG 來源：${c.instagramSource}（因 Instagram 未登入限制，建議點擊後於裝置內開啟確認最新狀態）`;
+    } else {
+      els.dlgIgLink.hidden = true;
+      els.dlgIgNote.hidden = false;
+      els.dlgIgNote.textContent = "目前尚未自公開維基百科取得已查證的官方 Instagram 帳號連結，為避免誤連假帳號暫不列入。";
+    }
 
     if (c.teamVideo) {
       els.dlgVideoLink.hidden = false;

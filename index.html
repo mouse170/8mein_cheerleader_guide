@@ -120,6 +120,7 @@
               <button type="button" class="chip-btn" data-filter="all" aria-pressed="true">全部名單</button>
               <button type="button" class="chip-btn" data-filter="top10" aria-pressed="false">TOP 10</button>
               <button type="button" class="chip-btn" data-filter="taiwan" aria-pressed="false">具台灣經歷</button>
+              <button type="button" class="chip-btn" data-filter="hasIg" aria-pressed="false">有已驗證 IG</button>
               <button type="button" class="chip-btn" data-filter="picks" aria-pressed="false">我的模擬 3 票</button>
             </div>
 
@@ -275,9 +276,11 @@
 
           <div class="dlg-actions">
             <button type="button" id="dlgPickBtn" class="btn-primary"></button>
+            <a id="dlgIgLink" class="btn-ig" href="#" target="_blank" rel="noopener noreferrer" hidden></a>
             <a id="dlgVideoLink" class="btn-secondary" href="#" target="_blank" rel="noopener noreferrer">觀看球團應援影片</a>
             <a class="btn-ghost" href="https://8mein.com/layout/cheer.html" target="_blank" rel="noopener noreferrer">前往官網投票</a>
           </div>
+          <p id="dlgIgNote" class="dlg-ig-note" hidden></p>
         </div>
       </div>
     </div>

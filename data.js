@@ -188,7 +188,10 @@ window.CHEER_DATA = {
         0.5,
         0.207
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto"
+      "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "02",
@@ -232,7 +235,10 @@ window.CHEER_DATA = {
         0.5,
         0.207
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto"
+      "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "03",
@@ -271,7 +277,10 @@ window.CHEER_DATA = {
         0.5,
         0.207
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto"
+      "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "04",
@@ -311,7 +320,10 @@ window.CHEER_DATA = {
         0.5,
         0.207
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto"
+      "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "05",
@@ -351,7 +363,10 @@ window.CHEER_DATA = {
         0.5,
         0.207
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto"
+      "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "06",
@@ -393,7 +408,10 @@ window.CHEER_DATA = {
         0.51,
         0.318
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08"
+      "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08",
+      "instagram": "https://www.instagram.com/baeja_07/",
+      "instagramHandle": "baeja_07",
+      "instagramSource": "中韓維基百科確認"
     },
     {
       "no": "07",
@@ -430,7 +448,10 @@ window.CHEER_DATA = {
         0.632,
         0.213
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08"
+      "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08",
+      "instagram": "https://www.instagram.com/doa_1224/",
+      "instagramHandle": "doa_1224",
+      "instagramSource": "中韓維基百科確認"
     },
     {
       "no": "08",
@@ -468,7 +489,10 @@ window.CHEER_DATA = {
         0.443,
         0.211
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08"
+      "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08",
+      "instagram": "https://www.instagram.com/wlgus2qh/",
+      "instagramHandle": "wlgus2qh",
+      "instagramSource": "中韓維基百科確認"
     },
     {
       "no": "09",
@@ -503,7 +527,10 @@ window.CHEER_DATA = {
         0.521,
         0.169
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08"
+      "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08",
+      "instagram": "https://www.instagram.com/h0_barbie/",
+      "instagramHandle": "h0_barbie",
+      "instagramSource": "中文維基百科確認"
     },
     {
       "no": "10",
@@ -555,7 +582,10 @@ window.CHEER_DATA = {
         0.513,
         0.306
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08"
+      "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "11",
@@ -588,7 +618,10 @@ window.CHEER_DATA = {
         0.547,
         0.209
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8"
+      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "12",
@@ -621,7 +654,10 @@ window.CHEER_DATA = {
         0.231,
         0.213
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8"
+      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "13",
@@ -654,7 +690,10 @@ window.CHEER_DATA = {
         0.548,
         0.216
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8"
+      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
+      "instagram": "https://www.instagram.com/zzzzzoohee/",
+      "instagramHandle": "zzzzzoohee",
+      "instagramSource": "中韓維基百科確認"
     },
     {
       "no": "14",
@@ -689,7 +728,10 @@ window.CHEER_DATA = {
         0.413,
         0.239
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8"
+      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
+      "instagram": "https://www.instagram.com/naaa_.y/",
+      "instagramHandle": "naaa_.y",
+      "instagramSource": "中韓維基百科確認"
     },
     {
       "no": "15",
@@ -726,7 +768,10 @@ window.CHEER_DATA = {
         0.522,
         0.368
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8"
+      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
+      "instagram": "https://www.instagram.com/godxxu_v0v/",
+      "instagramHandle": "godxxu_v0v",
+      "instagramSource": "韓文維基百科確認"
     },
     {
       "no": "16",
@@ -772,7 +817,10 @@ window.CHEER_DATA = {
         0.539,
         0.361
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8"
+      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
+      "instagram": "https://www.instagram.com/2geum_j._.j/",
+      "instagramHandle": "2geum_j._.j",
+      "instagramSource": "中韓維基百科確認"
     },
     {
       "no": "17",
@@ -814,7 +862,10 @@ window.CHEER_DATA = {
         0.502,
         0.226
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8"
+      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
+      "instagram": "https://www.instagram.com/jjina_v0v/",
+      "instagramHandle": "jjina_v0v",
+      "instagramSource": "中韓維基百科確認"
     },
     {
       "no": "18",
@@ -864,7 +915,10 @@ window.CHEER_DATA = {
         0.663,
         0.432
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8"
+      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
+      "instagram": "https://www.instagram.com/1eeyebin_/",
+      "instagramHandle": "1eeyebin_",
+      "instagramSource": "中文維基百科確認"
     },
     {
       "no": "19",
@@ -908,7 +962,10 @@ window.CHEER_DATA = {
         0.42,
         0.28
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8"
+      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "20",
@@ -954,7 +1011,10 @@ window.CHEER_DATA = {
         0.35,
         0.23
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8"
+      "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "21",
@@ -1007,7 +1067,10 @@ window.CHEER_DATA = {
         0.409,
         0.324
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE"
+      "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE",
+      "instagram": "https://www.instagram.com/neck_na_a/",
+      "instagramHandle": "neck_na_a",
+      "instagramSource": "中文維基百科確認"
     },
     {
       "no": "22",
@@ -1046,7 +1109,10 @@ window.CHEER_DATA = {
         0.458,
         0.214
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE"
+      "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "23",
@@ -1079,7 +1145,10 @@ window.CHEER_DATA = {
         0.479,
         0.229
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE"
+      "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "24",
@@ -1116,7 +1185,10 @@ window.CHEER_DATA = {
         0.602,
         0.261
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE"
+      "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE",
+      "instagram": "https://www.instagram.com/daaaaam__b/",
+      "instagramHandle": "daaaaam__b",
+      "instagramSource": "中文維基百科確認"
     },
     {
       "no": "25",
@@ -1154,7 +1226,10 @@ window.CHEER_DATA = {
         0.482,
         0.247
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE"
+      "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "26",
@@ -1205,7 +1280,10 @@ window.CHEER_DATA = {
         0.487,
         0.336
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk"
+      "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk",
+      "instagram": "https://www.instagram.com/90_allie/",
+      "instagramHandle": "90_allie",
+      "instagramSource": "中文維基百科確認"
     },
     {
       "no": "27",
@@ -1243,7 +1321,10 @@ window.CHEER_DATA = {
         0.538,
         0.343
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk"
+      "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk",
+      "instagram": "https://www.instagram.com/hajiwon.22/",
+      "instagramHandle": "hajiwon.22",
+      "instagramSource": "中文維基百科確認"
     },
     {
       "no": "28",
@@ -1290,7 +1371,10 @@ window.CHEER_DATA = {
         0.53,
         0.19
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk"
+      "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk",
+      "instagram": "https://www.instagram.com/s2uhan/",
+      "instagramHandle": "s2uhan",
+      "instagramSource": "中文維基百科確認"
     },
     {
       "no": "29",
@@ -1333,7 +1417,10 @@ window.CHEER_DATA = {
         0.523,
         0.23
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk"
+      "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "30",
@@ -1368,7 +1455,10 @@ window.CHEER_DATA = {
         0.631,
         0.213
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk"
+      "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "31",
@@ -1427,7 +1517,10 @@ window.CHEER_DATA = {
         0.412,
         0.267
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI"
+      "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI",
+      "instagram": "https://www.instagram.com/mong2_mom/",
+      "instagramHandle": "mong2_mom",
+      "instagramSource": "中文維基百科確認"
     },
     {
       "no": "32",
@@ -1475,7 +1568,10 @@ window.CHEER_DATA = {
         0.512,
         0.267
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI"
+      "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI",
+      "instagram": "https://www.instagram.com/seo_hsss/",
+      "instagramHandle": "seo_hsss",
+      "instagramSource": "中韓維基百科確認"
     },
     {
       "no": "33",
@@ -1527,7 +1623,10 @@ window.CHEER_DATA = {
         0.388,
         0.278
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI"
+      "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI",
+      "instagram": "https://www.instagram.com/hhhhh__ji/",
+      "instagramHandle": "hhhhh__ji",
+      "instagramSource": "中文維基百科確認"
     },
     {
       "no": "34",
@@ -1576,7 +1675,10 @@ window.CHEER_DATA = {
         0.657,
         0.291
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI"
+      "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "35",
@@ -1620,7 +1722,10 @@ window.CHEER_DATA = {
         0.462,
         0.364
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI"
+      "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "36",
@@ -1660,7 +1765,10 @@ window.CHEER_DATA = {
         0.486,
         0.242
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU"
+      "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "37",
@@ -1704,7 +1812,10 @@ window.CHEER_DATA = {
         0.484,
         0.282
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU"
+      "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "38",
@@ -1752,7 +1863,10 @@ window.CHEER_DATA = {
         0.5,
         0.23
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU"
+      "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU",
+      "instagram": "https://www.instagram.com/hyejun_57/",
+      "instagramHandle": "hyejun_57",
+      "instagramSource": "中文維基百科確認"
     },
     {
       "no": "39",
@@ -1791,7 +1905,10 @@ window.CHEER_DATA = {
         0.507,
         0.291
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU"
+      "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU",
+      "instagram": "https://www.instagram.com/chacha721/",
+      "instagramHandle": "chacha721",
+      "instagramSource": "中文維基百科確認"
     },
     {
       "no": "40",
@@ -1836,7 +1953,10 @@ window.CHEER_DATA = {
         0.75,
         0.28
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU"
+      "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "41",
@@ -1888,7 +2008,10 @@ window.CHEER_DATA = {
         0.607,
         0.365
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo"
+      "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
+      "instagram": "https://www.instagram.com/0_gwlny/",
+      "instagramHandle": "0_gwlny",
+      "instagramSource": "中文維基百科確認"
     },
     {
       "no": "42",
@@ -1938,7 +2061,10 @@ window.CHEER_DATA = {
         0.385,
         0.208
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo"
+      "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "43",
@@ -1982,7 +2108,10 @@ window.CHEER_DATA = {
         0.448,
         0.286
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo"
+      "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "44",
@@ -2024,7 +2153,10 @@ window.CHEER_DATA = {
         0.475,
         0.404
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo"
+      "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "45",
@@ -2068,7 +2200,10 @@ window.CHEER_DATA = {
         0.504,
         0.264
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo"
+      "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "46",
@@ -2109,7 +2244,10 @@ window.CHEER_DATA = {
         0.379,
         0.213
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8"
+      "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8",
+      "instagram": "https://www.instagram.com/angel_youn/",
+      "instagramHandle": "angel_youn",
+      "instagramSource": "韓文維基百科確認"
     },
     {
       "no": "47",
@@ -2145,7 +2283,10 @@ window.CHEER_DATA = {
         0.601,
         0.187
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8"
+      "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "48",
@@ -2190,7 +2331,10 @@ window.CHEER_DATA = {
         0.474,
         0.418
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8"
+      "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8",
+      "instagram": "",
+      "instagramHandle": "",
+      "instagramSource": ""
     },
     {
       "no": "49",
@@ -2233,7 +2377,10 @@ window.CHEER_DATA = {
         0.495,
         0.251
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8"
+      "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8",
+      "instagram": "https://www.instagram.com/hanjieun0603/",
+      "instagramHandle": "hanjieun0603",
+      "instagramSource": "中文維基百科確認"
     },
     {
       "no": "50",
@@ -2282,7 +2429,10 @@ window.CHEER_DATA = {
         0.69,
         0.28
       ],
-      "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8"
+      "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8",
+      "instagram": "https://www.instagram.com/sy030_905/",
+      "instagramHandle": "sy030_905",
+      "instagramSource": "韓文維基百科確認"
     }
   ],
   "rankingSnapshot": {

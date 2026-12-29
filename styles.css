@@ -737,17 +737,19 @@ select {
 
 .card-media {
   position: relative;
+  inline-size: 100%;
   aspect-ratio: 3 / 4;
   background: var(--surface-muted);
   cursor: pointer;
   border: 0;
   padding: 0;
-  inline-size: 100%;
   display: block;
   overflow: hidden;
 }
 
 .card-media img {
+  position: absolute;
+  inset: 0;
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
@@ -1083,9 +1085,11 @@ select {
   padding: 0;
   background: var(--surface);
   color: var(--ink);
-  inline-size: min(960px, calc(100vw - 2rem));
-  max-block-size: calc(100dvh - 2rem);
-  overflow: auto;
+  inline-size: min(960px, calc(100% - 1.5rem));
+  max-inline-size: calc(100vw - 1.5rem);
+  max-block-size: calc(100dvh - 1.5rem);
+  overflow-x: hidden;
+  overflow-y: auto;
   box-shadow: var(--shadow-lg);
 }
 
@@ -1097,6 +1101,8 @@ select {
 .dlg-shell {
   display: flex;
   flex-direction: column;
+  inline-size: 100%;
+  min-inline-size: 0;
 }
 
 .dlg-topbar {
@@ -1106,8 +1112,8 @@ select {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.85rem 1.25rem;
-  background: rgba(255, 255, 255, 0.94);
+  padding: 0.75rem 1.1rem;
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(8px);
   border-block-end: 1px solid var(--line);
 }
@@ -1150,16 +1156,21 @@ select {
   display: grid;
   grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
   gap: 1.5rem;
-  padding: 1.35rem;
+  padding: 1.25rem;
+  min-inline-size: 0;
 }
 
 .dlg-media {
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
+  min-inline-size: 0;
+  max-inline-size: 100%;
 }
 
 .dlg-main-photo-wrap {
+  position: relative;
+  inline-size: 100%;
   aspect-ratio: 3 / 4;
   border-radius: var(--radius-md);
   overflow: hidden;
@@ -1167,16 +1178,22 @@ select {
 }
 
 .dlg-main-photo-wrap img {
+  position: absolute;
+  inset: 0;
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
+  object-position: 50% 22%;
 }
 
 .dlg-thumbs {
   display: flex;
   gap: 0.45rem;
   overflow-x: auto;
+  max-inline-size: 100%;
+  min-inline-size: 0;
   padding-block-end: 0.25rem;
+  -webkit-overflow-scrolling: touch;
 }
 
 .dlg-thumb {
@@ -1322,6 +1339,39 @@ select {
   padding-block-start: 0.5rem;
 }
 
+.btn-ig {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.42rem;
+  border-radius: 999px;
+  padding: 0.65rem 1.15rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-ig:hover {
+  border-color: #c13584;
+  color: #c13584;
+  background: #fdf2f8;
+}
+
+.btn-ig[hidden],
+.dlg-ig-note[hidden] {
+  display: none;
+}
+
+.dlg-ig-note {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .hero-grid {
@@ -1337,7 +1387,15 @@ select {
   }
 
   .dlg-body {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.1rem;
+    padding: 1rem;
+  }
+
+  .dlg-main-photo-wrap {
+    max-inline-size: min(100%, 340px);
+    max-block-size: 52dvh;
+    margin-inline: auto;
   }
 }
 
