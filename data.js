@@ -149,7 +149,7 @@ window.CHEER_DATA = {
     {
       "no": "01",
       "noNum": 1,
-      "name": "姜秀景",
+      "name": "姜秀京",
       "krName": "강수경",
       "teamId": "kiwoom",
       "teamName": "培證英雄",
@@ -189,9 +189,9 @@ window.CHEER_DATA = {
         0.207
       ],
       "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/shu_gang._/",
+      "instagramHandle": "shu_gang._",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "02",
@@ -236,14 +236,14 @@ window.CHEER_DATA = {
         0.207
       ],
       "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/s_09k/",
+      "instagramHandle": "s_09k",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "03",
       "noNum": 3,
-      "name": "車藝娜",
+      "name": "車睿娜",
       "krName": "차예나",
       "teamId": "kiwoom",
       "teamName": "培證英雄",
@@ -278,14 +278,14 @@ window.CHEER_DATA = {
         0.207
       ],
       "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/o3o3o_5/",
+      "instagramHandle": "o3o3o_5",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "04",
       "noNum": 4,
-      "name": "崔惠琳",
+      "name": "崔惠潾",
       "krName": "최혜린",
       "teamId": "kiwoom",
       "teamName": "培證英雄",
@@ -321,14 +321,14 @@ window.CHEER_DATA = {
         0.207
       ],
       "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/dear_rin___/",
+      "instagramHandle": "dear_rin___",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "05",
       "noNum": 5,
-      "name": "李彩元",
+      "name": "李寀源",
       "krName": "이채원",
       "teamId": "kiwoom",
       "teamName": "培證英雄",
@@ -364,9 +364,9 @@ window.CHEER_DATA = {
         0.207
       ],
       "teamVideo": "https://www.youtube.com/watch?v=G9VtjzG7Qto",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/_chxewony/",
+      "instagramHandle": "_chxewony",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "06",
@@ -456,7 +456,7 @@ window.CHEER_DATA = {
     {
       "no": "08",
       "noNum": 8,
-      "name": "安芝玄",
+      "name": "安芝儇",
       "krName": "안지현",
       "teamId": "ssg",
       "teamName": "SSG 登陸者",
@@ -535,7 +535,7 @@ window.CHEER_DATA = {
     {
       "no": "10",
       "noNum": 10,
-      "name": "李妍珍",
+      "name": "李沿珍",
       "krName": "이연진",
       "teamId": "ssg",
       "teamName": "SSG 登陸者",
@@ -583,14 +583,14 @@ window.CHEER_DATA = {
         0.306
       ],
       "teamVideo": "https://www.youtube.com/watch?v=hOV4QgV_g08",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/yd._.mozzi/",
+      "instagramHandle": "yd._.mozzi",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "11",
       "noNum": 11,
-      "name": "盧佳賢",
+      "name": "魯佳炫",
       "krName": "노가현",
       "teamId": "nc",
       "teamName": "NC 恐龍",
@@ -619,14 +619,14 @@ window.CHEER_DATA = {
         0.209
       ],
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/_kahyun__/",
+      "instagramHandle": "_kahyun__",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "12",
       "noNum": 12,
-      "name": "尹佳英",
+      "name": "尹嘉暎",
       "krName": "윤가영",
       "teamId": "nc",
       "teamName": "NC 恐龍",
@@ -655,9 +655,9 @@ window.CHEER_DATA = {
         0.213
       ],
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/yoon.ga0/",
+      "instagramHandle": "yoon.ga0",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "13",
@@ -736,7 +736,7 @@ window.CHEER_DATA = {
     {
       "no": "15",
       "noNum": 15,
-      "name": "金秀賢",
+      "name": "金秀炫",
       "krName": "김수현",
       "teamId": "nc",
       "teamName": "NC 恐龍",
@@ -825,7 +825,7 @@ window.CHEER_DATA = {
     {
       "no": "17",
       "noNum": 17,
-      "name": "金晶兒",
+      "name": "金吉娜",
       "krName": "김진아",
       "teamId": "kt",
       "teamName": "KT 巫師",
@@ -923,7 +923,7 @@ window.CHEER_DATA = {
     {
       "no": "19",
       "noNum": 19,
-      "name": "桂有珍",
+      "name": "桂裕真",
       "krName": "계유진",
       "teamId": "kt",
       "teamName": "KT 巫師",
@@ -963,14 +963,14 @@ window.CHEER_DATA = {
         0.28
       ],
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/kyeyujin/",
+      "instagramHandle": "kyeyujin",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "20",
       "noNum": 20,
-      "name": "李書允",
+      "name": "李瑞允",
       "krName": "이서윤",
       "teamId": "kt",
       "teamName": "KT 巫師",
@@ -1012,9 +1012,9 @@ window.CHEER_DATA = {
         0.23
       ],
       "teamVideo": "https://www.youtube.com/watch?v=8Z4qZoaBcq8",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/tjdbs__06/",
+      "instagramHandle": "tjdbs__06",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "21",
@@ -1110,9 +1110,9 @@ window.CHEER_DATA = {
         0.214
       ],
       "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/ga__hyyun/",
+      "instagramHandle": "ga__hyyun",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "23",
@@ -1146,9 +1146,9 @@ window.CHEER_DATA = {
         0.229
       ],
       "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/naxxyeon/",
+      "instagramHandle": "naxxyeon",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "24",
@@ -1227,14 +1227,14 @@ window.CHEER_DATA = {
         0.247
       ],
       "teamVideo": "https://www.youtube.com/watch?v=6qptO80GbqE",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/cherish_ys/",
+      "instagramHandle": "cherish_ys",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "26",
       "noNum": 26,
-      "name": "金妍靜",
+      "name": "金娟婷",
       "krName": "김연정",
       "teamId": "hanwha",
       "teamName": "韓華鷹",
@@ -1418,9 +1418,9 @@ window.CHEER_DATA = {
         0.23
       ],
       "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/muyaho._.5/",
+      "instagramHandle": "muyaho._.5",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "30",
@@ -1456,9 +1456,9 @@ window.CHEER_DATA = {
         0.213
       ],
       "teamVideo": "https://www.youtube.com/watch?v=YzBhpOWv2Sk",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/jexxbi/",
+      "instagramHandle": "jexxbi",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "31",
@@ -1631,7 +1631,7 @@ window.CHEER_DATA = {
     {
       "no": "34",
       "noNum": 34,
-      "name": "柳賢珠",
+      "name": "柳炫朱",
       "krName": "류현주",
       "teamId": "doosan",
       "teamName": "斗山熊",
@@ -1676,14 +1676,14 @@ window.CHEER_DATA = {
         0.291
       ],
       "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/ryuhyeonjoo/",
+      "instagramHandle": "ryuhyeonjoo",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "35",
       "noNum": 35,
-      "name": "朱藝智",
+      "name": "朱叡智",
       "krName": "주예지",
       "teamId": "doosan",
       "teamName": "斗山熊",
@@ -1723,14 +1723,14 @@ window.CHEER_DATA = {
         0.364
       ],
       "teamVideo": "https://www.youtube.com/watch?v=cmnxP3phEQI",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/ijeyvv/",
+      "instagramHandle": "ijeyvv",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "36",
       "noNum": 36,
-      "name": "申書允",
+      "name": "申舒昀",
       "krName": "신서윤",
       "teamId": "lg",
       "teamName": "LG 雙子",
@@ -1766,9 +1766,9 @@ window.CHEER_DATA = {
         0.242
       ],
       "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/newseoyoon/",
+      "instagramHandle": "newseoyoon",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "37",
@@ -1813,9 +1813,9 @@ window.CHEER_DATA = {
         0.282
       ],
       "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/hxozu.o8/",
+      "instagramHandle": "hxozu.o8",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "38",
@@ -1871,7 +1871,7 @@ window.CHEER_DATA = {
     {
       "no": "39",
       "noNum": 39,
-      "name": "車榮鉉",
+      "name": "車榮玹",
       "krName": "차영현",
       "teamId": "lg",
       "teamName": "LG 雙子",
@@ -1913,7 +1913,7 @@ window.CHEER_DATA = {
     {
       "no": "40",
       "noNum": 40,
-      "name": "徐麗珍",
+      "name": "徐如辰",
       "krName": "서여진",
       "teamId": "lg",
       "teamName": "LG 雙子",
@@ -1954,9 +1954,9 @@ window.CHEER_DATA = {
         0.28
       ],
       "teamVideo": "https://www.youtube.com/watch?v=VY5AnemS-wU",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/jjin._.jjin/",
+      "instagramHandle": "jjin._.jjin",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "41",
@@ -2016,7 +2016,7 @@ window.CHEER_DATA = {
     {
       "no": "42",
       "noNum": 42,
-      "name": "朴星銀",
+      "name": "朴星垠",
       "krName": "박성은",
       "teamId": "kia",
       "teamName": "KIA 虎",
@@ -2062,9 +2062,9 @@ window.CHEER_DATA = {
         0.208
       ],
       "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/sung_eun216/",
+      "instagramHandle": "sung_eun216",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "43",
@@ -2109,9 +2109,9 @@ window.CHEER_DATA = {
         0.286
       ],
       "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/siraa_o.o/",
+      "instagramHandle": "siraa_o.o",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "44",
@@ -2154,14 +2154,14 @@ window.CHEER_DATA = {
         0.404
       ],
       "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/ye__eun._/",
+      "instagramHandle": "ye__eun._",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "45",
       "noNum": 45,
-      "name": "金珉瑞",
+      "name": "金旼抒",
       "krName": "김민서",
       "teamId": "kia",
       "teamName": "KIA 虎",
@@ -2201,14 +2201,14 @@ window.CHEER_DATA = {
         0.264
       ],
       "teamVideo": "https://www.youtube.com/watch?v=TxLBc_pinJo",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/mm._.seo_/",
+      "instagramHandle": "mm._.seo_",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "46",
       "noNum": 46,
-      "name": "千素允",
+      "name": "千昭允",
       "krName": "천소윤",
       "teamId": "samsung",
       "teamName": "三星獅",
@@ -2284,14 +2284,14 @@ window.CHEER_DATA = {
         0.187
       ],
       "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/hyeppily___/",
+      "instagramHandle": "hyeppily___",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "48",
       "noNum": 48,
-      "name": "柳世彬",
+      "name": "劉世彬",
       "krName": "유세빈",
       "teamId": "samsung",
       "teamName": "三星獅",
@@ -2332,9 +2332,9 @@ window.CHEER_DATA = {
         0.418
       ],
       "teamVideo": "https://www.youtube.com/watch?v=Lrki2aTePk8",
-      "instagram": "",
-      "instagramHandle": "",
-      "instagramSource": ""
+      "instagram": "https://www.instagram.com/live_for__me/",
+      "instagramHandle": "live_for__me",
+      "instagramSource": "韓文名、球隊名單與本人貼文交叉確認"
     },
     {
       "no": "49",
@@ -2385,7 +2385,7 @@ window.CHEER_DATA = {
     {
       "no": "50",
       "noNum": 50,
-      "name": "朴素泳",
+      "name": "朴昭映",
       "krName": "박소영",
       "teamId": "samsung",
       "teamName": "三星獅",
