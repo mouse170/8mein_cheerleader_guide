@@ -514,11 +514,12 @@
         : `<span class="history-tag">暫無其他公開歷屆紀錄</span>`;
 
     if (c.instagram && c.instagramHandle) {
+      const followersText = c.instagramFollowers != null ? Number(c.instagramFollowers).toLocaleString("zh-TW") : "";
       els.dlgIgLink.hidden = false;
       els.dlgIgLink.href = c.instagram;
-      els.dlgIgLink.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>Instagram @${escapeHtml(c.instagramHandle)}${c.instagramFollowers != null ? `・${Number(c.instagramFollowers).toLocaleString("zh-TW")} 粉絲` : ""}`;
+      els.dlgIgLink.innerHTML = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg><span class="ig-handle">@${escapeHtml(c.instagramHandle)}</span>${followersText ? `<span class="ig-count">${followersText} 粉絲</span>` : ""}`;
       els.dlgIgNote.hidden = false;
-      els.dlgIgNote.textContent = c.instagramFollowers != null ? `IG 粉絲 ${Number(c.instagramFollowers).toLocaleString("zh-TW")} 人（${c.instagramFollowersUpdatedAt} 查得）・來源：${c.instagramSource}` : `IG 粉絲數暫無法取得・來源：${c.instagramSource}`;
+      els.dlgIgNote.textContent = followersText ? `IG 粉絲 ${followersText} 人（${c.instagramFollowersUpdatedAt} 查得）· 來源：${c.instagramSource}` : `IG 粉絲數暫無法取得 · 來源：${c.instagramSource}`;
     } else {
       els.dlgIgLink.hidden = true;
       els.dlgIgNote.hidden = false;
