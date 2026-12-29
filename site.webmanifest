@@ -4,8 +4,8 @@
   "description": "KBO 10 球團 50 位啦啦隊候選人繁體中文圖鑑與即時 TOP 10 排名",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#fcf7f9",
-  "theme_color": "#7c1545",
+  "background_color": "#f4f1ec",
+  "theme_color": "#141115",
   "icons": [
     {
       "src": "assets/favicon-192.png",

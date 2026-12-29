@@ -138,7 +138,7 @@
             <span class="podium-info">
               <span class="podium-rank">${labelMap[item.rank] || `第 ${item.rank} 名`}</span>
               <span class="podium-name">${escapeHtml(c.name)} · ${escapeHtml(c.krName)}</span>
-              <span class="podium-team">${escapeHtml(c.teamName)} · No.${c.no}</span>
+              <span class="podium-team">${escapeHtml(c.teamName)} · ${c.noNum} 號</span>
             </span>
             <span class="podium-share">${Number(item.share).toFixed(1)}%</span>
           </button>
@@ -157,7 +157,7 @@
             <img class="runner-avatar" src="${escapeHtml(c.photo)}" alt="${escapeHtml(c.name)}" style="object-position:${focusPosition(c)}" loading="lazy" />
             <span class="runner-meta">
               <strong>${escapeHtml(c.name)} <span style="font-weight:500;color:var(--ink-muted)">${escapeHtml(c.krName)}</span></strong>
-              <small>${escapeHtml(c.teamName)} · No.${c.no}</small>
+              <small>${escapeHtml(c.teamName)} · ${c.noNum} 號</small>
             </span>
             <span class="runner-share">${Number(item.share).toFixed(1)}%</span>
           </button>
@@ -169,6 +169,35 @@
       btn.addEventListener("click", () => openDialogByNo(btn.dataset.openNo));
     });
     els.runnerUpList.querySelectorAll("[data-open-no]").forEach((btn) => {
+      btn.addEventListener("click", () => openDialogByNo(btn.dataset.openNo));
+    });
+
+    renderHeroSpotlight();
+  }
+
+  function renderHeroSpotlight() {
+    const stage = document.getElementById("heroStage");
+    if (!stage) return;
+    const top = (state.ranking.top || []).slice(0, 3);
+    stage.innerHTML = top
+      .map((item, idx) => {
+        const c = byNo.get(item.no);
+        if (!c) return "";
+        const isLead = idx === 0;
+        return `
+          <button type="button" class="stage-card ${isLead ? "is-lead" : ""}" data-open-no="${c.no}" aria-label="查看第 ${item.rank} 名 ${escapeHtml(c.name)}">
+            <span class="stage-photo">
+              <img src="${escapeHtml(c.photo)}" alt="${escapeHtml(c.name)}" style="object-position:${focusPosition(c)}" ${isLead ? 'fetchpriority="high"' : ""} />
+            </span>
+            <span class="stage-caption">
+              <strong>第 ${item.rank} 名 · ${escapeHtml(c.name)}</strong>
+              <span>${Number(item.share).toFixed(1)}%</span>
+            </span>
+          </button>
+        `;
+      })
+      .join("");
+    stage.querySelectorAll("[data-open-no]").forEach((btn) => {
       btn.addEventListener("click", () => openDialogByNo(btn.dataset.openNo));
     });
   }
@@ -331,7 +360,7 @@
             <button type="button" class="card-media" data-open-no="${c.no}" aria-label="查看 ${escapeHtml(c.name)} 詳細資料">
               <img src="${escapeHtml(c.photo)}" alt="${escapeHtml(c.name)}（${escapeHtml(c.krName)}）" style="object-position:${focusPosition(c)}" loading="lazy" />
               <span class="card-badges">
-                <span class="badge-no">No.${c.no}</span>
+                <span class="badge-no">${c.noNum} 號</span>
                 ${rk ? `<span class="badge-rank">第 ${rk.rank} 名 · ${Number(rk.share).toFixed(1)}%</span>` : ""}
               </span>
               ${c.hasTaiwan ? `<span class="card-tw-tag">旅台應援經歷</span>` : ""}
@@ -427,7 +456,7 @@
     const c = byNo.get(no);
     if (!c) return;
 
-    els.dlgBadge.textContent = `No.${c.no}`;
+    els.dlgBadge.textContent = `${c.noNum} 號`;
     els.dlgTeamLabel.textContent = `${c.teamName}（${teamsById.get(c.teamId)?.enName || ""}）`;
     els.dlgTeamLabel.style.color = c.teamColor;
     els.dlgName.textContent = c.name;
@@ -596,6 +625,31 @@
     }
   });
 
+  function initMotion() {
+    const items = Array.from(document.querySelectorAll(".reveal"));
+    if (!items.length) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) {
+      items.forEach((el) => el.classList.add("is-in"));
+      return;
+    }
+    items.forEach((el, idx) => {
+      el.style.setProperty("--delay", `${(idx % 4) * 65}ms`);
+      el.classList.add("is-ready");
+    });
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-in");
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: "0px 0px -24px 0px" }
+    );
+    items.forEach((el) => io.observe(el));
+  }
+
   // Init
   initStats();
   renderRanking();
@@ -603,5 +657,6 @@
   renderTeamBanner();
   renderCandidates();
   renderBallotBar();
+  initMotion();
   fetchLiveRanking(false);
 })();
