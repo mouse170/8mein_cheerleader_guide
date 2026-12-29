@@ -1433,3 +1433,6 @@ select {
     scroll-behavior: auto !important;
   }
 }
+
+.dlg-name-row{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+.dlg-name-row .btn-ig{flex:0 0 auto}
