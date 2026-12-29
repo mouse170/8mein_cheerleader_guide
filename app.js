@@ -125,7 +125,7 @@
     const updated = state.ranking.updatedAt || "快照";
     els.rankingStatus.textContent = `更新時間：${updated}（韓國時間）`;
 
-    const podiumOrder = [top[1], top[0], top[2]].filter(Boolean);
+    const podiumOrder = [top[0], top[1], top[2]].filter(Boolean);
     const labelMap = { 1: "第 1 名", 2: "第 2 名", 3: "第 3 名" };
 
     els.podiumGrid.innerHTML = podiumOrder
