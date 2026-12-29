@@ -2,7 +2,7 @@
 
 本專案為韓國保養品牌 **EIGHTMEIN（팔색미인）× OSEN** 所舉辦之「2026 치어리더 스타 대상（2026 啦啦隊之星大賞）」投票活動的**繁體中文非官方介紹指南**，完整收錄 KBO 10 球團共 50 位候選人檔案。
 
-- 線上網站（GitHub Pages）：`https://mouse170.github.io/8ein_cheerleader_guide/`
+- 線上網站（GitHub Pages）：`https://mouse170.github.io/8mein_cheerleader_guide/`
 - 官方投票活動頁：`https://8mein.com/layout/cheer.html`
 
 ## 功能特色
