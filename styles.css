@@ -1533,3 +1533,5 @@ select {
     transform: none;
   }
 }
+
+.card-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.45rem}.tag-chip{border:1px solid var(--line,#ddd);background:transparent;border-radius:999px;padding:.18rem .55rem;font-size:.72rem;cursor:pointer;color:inherit}.tag-chip:hover{border-color:currentColor}

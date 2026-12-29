@@ -13,6 +13,7 @@
     quickFilter: "all",
     query: "",
     sort: "no",
+    tag: "all",
     ranking: DATA.rankingSnapshot || { updatedAt: "", top: [] },
     rankingMap: new Map(),
     picks: loadPicks(),
@@ -70,6 +71,22 @@
       .replace(/'/g, "&#39;");
   }
 
+  function candidateTags(c) {
+    const tags = [];
+    if (c.hasTaiwan) tags.push("具台灣應援經歷");
+    if (c.instagramFollowers >= 100000) tags.push("IG 粉絲 10 萬以上");
+    else if (c.instagramFollowers >= 50000) tags.push("IG 粉絲 5 萬以上");
+    const leagues = new Set((c.history || []).map((h) => (h.match(/（([^）]+)）/) || [])[1]).filter(Boolean));
+    if (leagues.size >= 2) tags.push("跨聯盟應援經歷");
+    (c.history || []).forEach((h) => tags.push(`曾應援 ${h.replace(/（[^）]+）$/, "")}`));
+    tags.push(`同經紀公司 ${c.agency}`);
+    if (c.birthYear) tags.push(`${c.birthYear} 年生`);
+    return [...new Set(tags)];
+  }
+  const tagCounts = new Map();
+  DATA.candidates.forEach((c) => candidateTags(c).forEach((t) => tagCounts.set(t, (tagCounts.get(t) || 0) + 1)));
+  const commonTags = [...tagCounts.entries()].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh-TW"));
+
   // DOM refs
   const els = {
     twCountStat: document.getElementById("twCountStat"),
@@ -80,6 +97,7 @@
     teamTabs: document.getElementById("teamTabs"),
     searchInput: document.getElementById("searchInput"),
     sortSelect: document.getElementById("sortSelect"),
+    tagSelect: document.getElementById("tagSelect"),
     teamBanner: document.getElementById("teamBanner"),
     candidateGrid: document.getElementById("candidateGrid"),
     resultCount: document.getElementById("resultCount"),
@@ -113,6 +131,9 @@
   };
 
   function initStats() {
+    if (els.tagSelect) {
+      els.tagSelect.innerHTML = `<option value="all">全部共通點</option>` + commonTags.map(([t, n]) => `<option value="${escapeHtml(t)}">${escapeHtml(t)}（${n} 位）</option>`).join("");
+    }
     const twCount = DATA.candidates.filter((c) => c.hasTaiwan).length;
     if (els.twCountStat) {
       els.twCountStat.textContent = `含 ${twCount} 位具台灣聯賽應援資歷`;
@@ -297,6 +318,7 @@
       if (state.quickFilter === "taiwan" && !c.hasTaiwan) return false;
       if (state.quickFilter === "hasIg" && !c.instagram) return false;
       if (state.quickFilter === "picks" && !state.picks.includes(c.no)) return false;
+      if (state.tag !== "all" && !candidateTags(c).includes(state.tag)) return false;
       if (q) {
         const haystack = [
           c.no,
@@ -329,6 +351,9 @@
         break;
       case "birthAsc":
         list.sort((a, b) => (a.birthYear ?? 9999) - (b.birthYear ?? 9999) || a.noNum - b.noNum);
+        break;
+      case "igFollowersDesc":
+        list.sort((a, b) => (b.instagramFollowers ?? -1) - (a.instagramFollowers ?? -1) || a.noNum - b.noNum);
         break;
       case "heightDesc":
         list.sort((a, b) => (b.heightCm ?? 0) - (a.heightCm ?? 0) || a.noNum - b.noNum);
@@ -373,6 +398,8 @@
               <span class="card-team-pill">${escapeHtml(c.teamName)}</span>
               <span class="card-meta">${escapeHtml(c.birthYear ? `${c.birthYear} 年生` : "生年未公開")} · ${escapeHtml(formatHeight(c))}</span>
               <span class="card-agency">經紀公司：${escapeHtml(c.agency)}</span>
+              ${c.instagramFollowers != null ? `<span class="card-agency">IG 粉絲：${Number(c.instagramFollowers).toLocaleString("zh-TW")}</span>` : ""}
+              <span class="card-tags">${candidateTags(c).filter((t) => tagCounts.get(t) >= 2).slice(0, 3).map((t) => `<button type="button" class="tag-chip" data-tag="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join("")}</span>
             </div>
             <div class="card-actions">
               <button type="button" class="btn-detail" data-open-no="${c.no}">完整介紹</button>
@@ -574,6 +601,14 @@
     renderCandidates();
   });
 
+  els.candidateGrid.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-tag]");
+    if (!btn) return;
+    state.tag = btn.dataset.tag;
+    if (els.tagSelect) els.tagSelect.value = state.tag;
+    renderCandidates();
+  });
+  if (els.tagSelect) els.tagSelect.addEventListener("change", (e) => { state.tag = e.target.value; renderCandidates(); });
   els.sortSelect.addEventListener("change", (e) => {
     state.sort = e.target.value;
     renderCandidates();
@@ -584,6 +619,8 @@
     state.quickFilter = "all";
     state.query = "";
     state.sort = "no";
+    state.tag = "all";
+    if (els.tagSelect) els.tagSelect.value = "all";
     els.searchInput.value = "";
     els.sortSelect.value = "no";
     document.querySelectorAll(".chip-btn").forEach((b) => {
